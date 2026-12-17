@@ -12,7 +12,7 @@ defmodule Backoffice.MixProject do
       elixir: "~> 1.18",
       deps: [
         {:aike_http, in_umbrella: true},
-        {:argon2_elixir, "~> 4.1"},
+        {:argon2_elixir, "~> 5.0"},
         {:aike_observability, in_umbrella: true},
         {:kyc_core, in_umbrella: true},
         {:ecto_sql, "~> 3.13"},
